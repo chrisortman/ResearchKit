@@ -43,7 +43,6 @@
 #import <ResearchKit/ORKAnswerFormat_Private.h>
 #import <ResearchKit/ORKConsentDocument_Private.h>
 #import <ResearchKit/ORKConsentSection_Private.h>
-#import <ResearchKit/ORKHTMLPDFPageRenderer.h>
 #import <ResearchKit/ORKOrderedTask_Private.h>
 #import <ResearchKit/ORKPageStep_Private.h>
 #import <ResearchKit/ORKRecorder_Private.h>
@@ -127,7 +126,6 @@
 #import <ResearchKit/ORKLocationRecorder.h>
 #import <ResearchKit/ORKPedometerRecorder.h>
 #import <ResearchKit/ORKTouchRecorder.h>
-#import <ResearchKit/ORKHTMLPDFPageRenderer.h>
 
 // For custom steps
 #import <ResearchKit/ORKStepView_Private.h>
