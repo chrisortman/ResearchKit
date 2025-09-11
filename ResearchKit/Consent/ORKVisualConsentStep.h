@@ -52,7 +52,8 @@ NS_ASSUME_NONNULL_BEGIN
  An `ORKVisualConsentStep` object produces an `ORKStepResult` object, in which the dates indicate the total amount of time participants have spent in the consent process, and the route by which they can exit the consent process.
  */
 
- API_UNAVAILABLE(watchos, tvos)
+
+ORK_CLASS_AVAILABLE
 @interface ORKVisualConsentStep : ORKStep
 
 /**

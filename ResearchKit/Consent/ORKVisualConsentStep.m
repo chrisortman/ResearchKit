@@ -40,6 +40,10 @@
 
 @implementation ORKVisualConsentStep
 
++ (void)load {
+    // Force class symbol export
+}
+
 + (Class)stepViewControllerClass {
     return [ORKVisualConsentStepViewController class];
 }
